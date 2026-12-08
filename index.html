@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211311">
+  <title>偏爱是你 · 专属回忆相册</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="masthead">
+    <a href="#top" class="brand" aria-label="回到相册开场"><span class="brand-line"></span><span id="brandText">写给你</span><small id="recipientLabel">致【她的名字】</small></a>
+    <a class="champions" href="#top" aria-label="回到相册开场">
+      <span class="eyebrow" id="anniversaryLabel">一份只属于你的浪漫</span>
+      <span class="metal small-metal" id="headerTitle">我的唯一女主角</span>
+    </a>
+    <nav class="nav-actions" aria-label="相册导航">
+      <button class="enter-button" id="enterButton">翻开相册 <span aria-hidden="true">↗</span></button>
+      <button class="menu-button" id="menuButton" aria-label="打开目录" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </nav>
+  </header>
+  <main id="top" aria-label="专属照片回忆展">
+    <div class="scroll-track" id="scrollTrack">
+      <section class="exhibition" id="exhibition" aria-label="滚动，慢慢翻开我们的回忆">
+        <div class="headline" id="headline">
+          <div class="headline-kicker"><i></i><span id="headlineKicker">把所有心动，都留给你</span><i></i></div>
+          <h1 class="metal" id="heroTitle"><span id="heroWord">偏爱</span> <span id="heroYear">是你</span></h1>
+        </div>
+        <div class="story-headline" id="storyHeadline" aria-hidden="true">
+          <div class="headline-kicker"><i></i><span id="storyKicker">慢慢翻开，属于我们的故事</span><i></i></div>
+          <h2 class="metal" id="storyTitle">每一帧，都是你</h2>
+        </div>
+        <div class="side-note side-note-left" id="sideLeft">每一帧，都是心动</div>
+        <div class="side-note side-note-right" id="sideRight">而你，是唯一主角</div>
+        <div class="poster-layer" id="posters" aria-label="我们的照片"></div>
+        <div class="portrait-halo" aria-hidden="true"></div>
+        <div class="portrait-anchor" id="portraitAnchor">
+          <div class="portrait-visual" id="portraitVisual">
+            <img id="heroPortrait" alt="她的专属人像" hidden>
+            <div class="portrait-placeholder" id="portraitPlaceholder">
+              <span class="portrait-ornament" aria-hidden="true">01</span>
+              <span class="portrait-tag">中央人像预留</span>
+              <strong id="portraitLabel">你的女主角</strong>
+              <span class="portrait-caption">这里，留给最特别的你</span>
+              <span class="portrait-slot-note">全身或半身 · 透明背景</span>
+            </div>
+          </div>
+        </div>
+        <div class="gallery-heading" id="galleryHeading"><span class="eyebrow" id="galleryKicker">把平凡的日子，收藏成浪漫</span><h2 class="metal" id="galleryTitle">我们的回忆</h2></div>
+        <div class="stage-bottom" id="stageBottom">
+          <button class="scroll-cue" id="scrollCue"><span class="scroll-line"></span><span>滚动，慢慢靠近你</span><span aria-hidden="true">↓</span></button>
+          <div class="gallery-controls" id="galleryControls" hidden>
+            <div class="view-switch" role="group" aria-label="照片展示方式">
+              <button class="view-button active" data-view="carousel" aria-label="环绕相册" aria-pressed="true"><span class="carousel-icon" aria-hidden="true">▥</span><span>环绕</span></button>
+              <button class="view-button" data-view="grid" aria-label="照片墙" aria-pressed="false"><span class="grid-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>照片墙</span></button>
+            </div>
+            <p id="galleryHint">拖动或滚动浏览 · 点击照片放大</p>
+            <p class="active-photo" id="activePhoto" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="chapter-indicator" aria-label="故事章节">
+          <button data-chapter="0" class="active" aria-label="第一幕：偏爱是你" aria-current="step"></button>
+          <button data-chapter="1" aria-label="第二幕：每一帧都是你"></button>
+          <button data-chapter="2" aria-label="第三幕：我们的回忆"></button>
+        </div>
+        <span class="scene-count" id="sceneCount">第一幕 <i>/</i> 共三幕</span>
+        <div class="loading" id="loading" role="status"><span>正在收藏我们的回忆</span><i></i></div>
+      </section>
+    </div>
+  </main>
+  <div class="menu-overlay" id="menu" hidden>
+    <p class="eyebrow" id="menuHeading">写给【她的名字】的一封情书</p>
+    <nav aria-label="故事目录">
+      <a href="#top" data-destination="0"><small>一</small><span id="menuHero">偏爱是你</span><b>↗</b></a>
+      <a href="#story" data-destination="1"><small>二</small><span id="menuStory">每一帧，都是你</span><b>↗</b></a>
+      <a href="#gallery" data-destination="2"><small>三</small><span id="menuGallery">我们的回忆</span><b>↗</b></a>
+    </nav>
+    <p class="menu-credit" id="dedication">想把往后的每一个明天，都写成我们。</p>
+    <p class="signature" id="signature">来自【你的名字】</p>
+  </div>
+  <dialog class="poster-dialog" id="posterDialog" aria-label="照片与回忆">
+    <button class="close-dialog" id="closeDialog" aria-label="关闭照片">×</button>
+    <button class="poster-prev" id="previousPoster" aria-label="上一张照片">←</button>
+    <figure>
+      <div class="dialog-image-wrap"><img id="fullPoster" alt="" hidden><div id="dialogPlaceholder" class="dialog-placeholder" hidden><span>照片预留位置</span><strong id="dialogSlot"></strong><p id="dialogBrief"></p></div></div>
+      <figcaption><span class="eyebrow" id="posterCounter"></span><h2 id="posterName"></h2><p id="posterCredit"></p><time id="posterDate" hidden></time></figcaption>
+    </figure>
+    <button class="poster-next" id="nextPoster" aria-label="下一张照片">→</button>
+  </dialog>
+  <noscript><p class="noscript">请启用浏览器的 JavaScript，以浏览这份专属相册。</p></noscript>
+  <script src="./album.js" defer></script>
+</body>
+</html>
